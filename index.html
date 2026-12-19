@@ -4,6 +4,7 @@
 
 <head>
 <meta name="robots" content="noindex">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 
 <title>Andrew Hahm</title>
 
@@ -25,6 +26,7 @@ h2 {
 }
 
 div.flex-container {
+  display: flex;
   flex-direction: column;
 }
 
@@ -32,6 +34,17 @@ div.flex-container > div {
   margin: 10px;
 }
 
+@media screen and (min-width:768px) {
+  div.flex-container {
+    display: flex;
+    flex-direction: row;
+  }
+  div.flex-container > div {
+    margin: 10px;
+  }
+}
+
+<!--
 div.headshot {
   
 }
@@ -39,17 +52,12 @@ div.headshot {
 div.central-ele {
   
 }
+-->
 
 div.right-pad {
   width: 100%;
 }
 
-@media screen and (min-width:768px) {
-  div.flex-container {
-    display: flex;
-    flex-direction: row;
-  }
-}
 </style>
 
 </head>
