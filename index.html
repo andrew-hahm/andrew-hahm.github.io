@@ -25,8 +25,7 @@ h2 {
 }
 
 div.flex-container {
-  display: flex;
-  flex-direction: row;
+  flex-direction: column;
 }
 
 div.flex-container > div {
@@ -45,9 +44,10 @@ div.right-pad {
   width: 100%;
 }
 
-@media screen and (max-width:768px) {
+@media screen and (min-width:768px) {
   div.flex-container {
-    flex-direction: column;
+    display: flex;
+    flex-direction: row;
   }
 }
 </style>
